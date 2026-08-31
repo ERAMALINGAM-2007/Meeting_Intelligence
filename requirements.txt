@@ -1,0 +1,13 @@
+streamlit
+pandas
+plotly
+pydantic
+pydantic-settings
+python-dotenv
+ollama
+openai-whisper
+pyannote.audio
+reportlab
+torch
+torchaudio
+soundfile
